@@ -4,13 +4,13 @@
     "title": "中国游戏厂商海外信息差监控",
     "subtitle": "20 款国产游戏 × 50 个英文 SEO 关键词 · 每日巡检 · 含 P1→P2→P3 回退逻辑",
     "schema_version": 1,
-    "generated_at_cst": "2026-12-02 01:45:06",
+    "generated_at_cst": "2026-12-03 07:07:04",
     "data_mode": "live",
     "spec_sha": "9cd00c7db5c7eaadc02f7596ffc2cb436a7f30f71b359e7206365c9016898d5d",
     "network": false,
     "probe_detail": "P1 不可达（3s 探测超时被拒），P2 可达（Bing News RSS）",
     "alert": null,
-    "duration_sec": 1700.8,
+    "duration_sec": 1700.2,
     "counts": {
       "games": 24,
       "p0": 2,
@@ -221,7 +221,7 @@
       "launch_date": "2026-10-29",
       "cn_guide_score": 2,
       "gap_level": "高",
-      "trends_7d": 3.3,
+      "trends_7d": -25.1,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -230,25 +230,26 @@
       "note": "国际服先上线，国服2027+，时间窗口最干净",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": 3.3,
+          "available": true,
+          "value": -25.1,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 6.65,
+            "raw": 5.2,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 5.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -273,14 +274,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 30,
+          "score": 0,
           "weight": 20,
-          "weighted": 6.0,
-          "value": 3.3,
+          "weighted": 0.0,
+          "value": -25.1,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -333,20 +334,20 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 25.2,
+          "score": 24.6,
           "weight": 15,
-          "weighted": 3.78,
-          "value": -34,
+          "weighted": 3.69,
+          "value": -35,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 61.5,
-      "prev_total": 61.7,
-      "delta": -0.2,
-      "action_engine": "做数据表占位",
+      "total": 55.4,
+      "prev_total": 61.5,
+      "delta": -6.1,
+      "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
       "days_tracked": 31,
@@ -356,7 +357,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 55.5,
+          "total": 55.4,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -366,7 +367,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 46.5,
+          "total": 40.4,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -376,9 +377,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 46.5,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 40.4,
+          "action_engine": "监控不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -386,7 +387,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 25.5,
+          "total": 25.4,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -397,32 +398,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 6.65,
+      "trends_level_raw": 5.2,
+      "trends_level_note": "7d 均值 5.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 10,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
-      "launch_days": -34,
+      "launch_days": -35,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -433,14 +432,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": 3.3,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 6.65,
+        "rise": -25.1,
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 6.7 · 7d -25.1%"
       }
     },
     {
@@ -456,7 +455,7 @@
       "launch_date": "2026-10-29",
       "cn_guide_score": 4,
       "gap_level": "中",
-      "trends_7d": -12.1,
+      "trends_7d": -21.6,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -465,25 +464,26 @@
       "note": "PC/PS5买断，发售期爆发，长尾有限",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -12.1,
+          "available": true,
+          "value": -21.6,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 59.26,
+            "raw": 43.4,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 43.4 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -508,14 +508,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 15,
+          "score": 0,
           "weight": 20,
-          "weighted": 3.0,
-          "value": -12.1,
+          "weighted": 0.0,
+          "value": -21.6,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -568,20 +568,20 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 25.2,
+          "score": 24.6,
           "weight": 15,
-          "weighted": 3.78,
-          "value": -34,
+          "weighted": 3.69,
+          "value": -35,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 60.0,
-      "prev_total": 60.2,
-      "delta": -0.2,
-      "action_engine": "做数据表占位",
+      "total": 56.9,
+      "prev_total": 60.0,
+      "delta": -3.1,
+      "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
       "days_tracked": 31,
@@ -591,7 +591,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 57.0,
+          "total": 56.9,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -601,7 +601,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 45.0,
+          "total": 41.9,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -611,9 +611,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 45.0,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 41.9,
+          "action_engine": "监控不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -621,7 +621,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 27.0,
+          "total": 26.9,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -632,32 +632,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 59.26,
+      "trends_level_raw": 43.4,
+      "trends_level_note": "7d 均值 43.4 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 2,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -34,
+      "launch_days": -35,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -668,14 +666,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -12.1,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "harvest",
+        "label": "收割长尾",
+        "rank": 3,
+        "water": 59.26,
+        "rise": -21.6,
+        "trend": "falling",
+        "water_band": "high",
+        "note": "水位 59.3 · 7d -21.6%"
       }
     },
     {
@@ -700,7 +698,7 @@
       "note": "国际服首测中，正式服节奏未定",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -708,17 +706,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.0,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -750,7 +748,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -879,16 +877,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.0,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 22,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -905,11 +903,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 0.0,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -925,7 +923,7 @@
       "launch_date": null,
       "cn_guide_score": 3,
       "gap_level": "高",
-      "trends_7d": -31.4,
+      "trends_7d": 594.4,
       "reddit_daily": 13,
       "x_mentions": null,
       "total_score": null,
@@ -934,25 +932,26 @@
       "note": "生活模拟类，海外未上线，提前建内容库",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -31.4,
+          "available": true,
+          "value": 594.4,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 10.42,
+            "raw": 8.1,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 8.1 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -977,14 +976,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 0,
+          "score": 100,
           "weight": 20,
-          "weighted": 0.0,
-          "value": -31.4,
+          "weighted": 20.0,
+          "value": 594.4,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -1047,10 +1046,10 @@
           "note": "无确定档期"
         }
       ],
-      "total": 54.0,
-      "prev_total": 52.5,
-      "delta": 1.5,
-      "action_engine": "监控不投入",
+      "total": 74.0,
+      "prev_total": 54.0,
+      "delta": 20.0,
+      "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
       "days_tracked": 31,
@@ -1070,8 +1069,8 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 42.0,
-          "action_engine": "监控不投入",
+          "total": 62.0,
+          "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
             "reddit"
@@ -1080,9 +1079,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 39.0,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 59.0,
+          "action_engine": "监控不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -1101,29 +1100,27 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 10.42,
+      "trends_level_raw": 8.1,
+      "trends_level_note": "7d 均值 8.1 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 9,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -1137,14 +1134,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -31.4,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "occupy",
+        "label": "优先占位",
+        "rank": 1,
+        "water": 10.42,
+        "rise": 594.4,
+        "trend": "rising",
+        "water_band": "low",
+        "note": "水位 10.4 · 7d +594.4%"
       }
     },
     {
@@ -1169,7 +1166,7 @@
       "note": "写实奇幻共斗新作，全球预约已开",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -1177,17 +1174,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.21,
+            "raw": 0.2,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1219,7 +1216,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -1283,8 +1280,8 @@
         }
       ],
       "total": 65.0,
-      "prev_total": 62.0,
-      "delta": 3.0,
+      "prev_total": 65.0,
+      "delta": 0.0,
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -1349,16 +1346,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.21,
+      "trends_level_raw": 0.2,
+      "trends_level_note": "7d 均值 0.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 18,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -1372,14 +1369,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
+        "key": "occupy",
+        "label": "优先占位",
+        "rank": 1,
+        "water": 0.21,
         "rise": 187.5,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "trend": "rising",
+        "water_band": "low",
+        "note": "水位 0.2 · 7d +187.5% · stale"
       }
     },
     {
@@ -1396,7 +1393,7 @@
       "launch_date": "2027-01-15",
       "cn_guide_score": 1,
       "gap_level": "高",
-      "trends_7d": -1.1,
+      "trends_7d": -9.2,
       "reddit_daily": 11,
       "x_mentions": null,
       "total_score": null,
@@ -1405,25 +1402,26 @@
       "note": "都市开放世界RPG，定档明确",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -1.1,
+          "available": true,
+          "value": -9.2,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 13.14,
+            "raw": 10.2,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 10.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1436,9 +1434,9 @@
         },
         "x_twitter": {
           "available": true,
-          "value": 11,
+          "value": 12,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 11 条",
+          "kind": "Bing News RSS 命中 12 条",
           "stale": false,
           "error": null,
           "tier": "P2"
@@ -1451,11 +1449,11 @@
           "score": 15,
           "weight": 20,
           "weighted": 3.0,
-          "value": -1.1,
+          "value": -9.2,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -1472,12 +1470,12 @@
         {
           "key": "x_official",
           "label": "X 官方公告",
-          "score": 90,
+          "score": 100,
           "weight": 15,
-          "weighted": 13.5,
-          "value": 11,
+          "weighted": 15.0,
+          "value": 12,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 11 条",
+          "kind": "Bing News RSS 命中 12 条",
           "stale": false,
           "note": ""
         },
@@ -1508,19 +1506,19 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 78.4,
+          "score": 77.8,
           "weight": 15,
-          "weighted": 11.76,
-          "value": 44,
+          "weighted": 11.67,
+          "value": 43,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
-          "note": "距上线 44 天"
+          "note": "距上线 43 天"
         }
       ],
-      "total": 58.3,
-      "prev_total": 58.4,
-      "delta": -0.1,
+      "total": 59.7,
+      "prev_total": 58.3,
+      "delta": 1.4,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -1531,7 +1529,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 55.3,
+          "total": 56.7,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -1541,7 +1539,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 46.3,
+          "total": 47.7,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -1551,9 +1549,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 44.8,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 44.7,
+          "action_engine": "监控不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -1561,7 +1559,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 29.8,
+          "total": 29.7,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -1572,32 +1570,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
-        "Bing News RSS 命中 11 条"
+        "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 13.14,
+      "trends_level_raw": 10.2,
+      "trends_level_note": "7d 均值 10.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 6,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
-      "x_state": 11,
+      "trends_anchor_high_raw": 63.1,
+      "x_state": 12,
       "gap_score": 9,
-      "launch_days": 44,
+      "launch_days": 43,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -1608,14 +1604,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -1.1,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 13.14,
+        "rise": -9.2,
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 13.1 · 7d -9.2%"
       }
     },
     {
@@ -1640,7 +1636,7 @@
       "note": "国内运营10年攻略极成熟，海外刚宣布",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -1648,17 +1644,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 2.01,
+            "raw": 1.6,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 1.6 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1690,7 +1686,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -1820,16 +1816,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 2.01,
+      "trends_level_raw": 1.6,
+      "trends_level_note": "7d 均值 1.6 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 14,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -1843,14 +1839,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
+        "key": "watch",
+        "label": "只监控",
+        "rank": 5,
+        "water": 2.01,
         "rise": 0.0,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "trend": "flat",
+        "water_band": "low",
+        "note": "水位 2.0 · 7d +0.0% · stale"
       }
     },
     {
@@ -1875,7 +1871,7 @@
       "note": "11月4日终局测试，国内预约3000万+",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -1883,17 +1879,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.77,
+            "raw": 0.6,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.6 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1925,7 +1921,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -2055,16 +2051,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.77,
+      "trends_level_raw": 0.6,
+      "trends_level_note": "7d 均值 0.6 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 17,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -2078,14 +2074,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 0.77,
         "rise": -34.8,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 0.8 · 7d -34.8% · stale"
       }
     },
     {
@@ -2101,7 +2097,7 @@
       "launch_date": "2025-11-14",
       "cn_guide_score": 4,
       "gap_level": "中",
-      "trends_7d": -1.2,
+      "trends_7d": -22.1,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -2110,25 +2106,26 @@
       "note": "海外已上线但英文攻略深度不够",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -1.2,
+          "available": true,
+          "value": -22.1,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 20.51,
+            "raw": 16.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 16.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -2153,14 +2150,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 15,
+          "score": 0,
           "weight": 20,
-          "weighted": 3.0,
-          "value": -1.2,
+          "weighted": 0.0,
+          "value": -22.1,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -2216,16 +2213,16 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -383,
+          "value": -384,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 56.2,
+      "total": 53.2,
       "prev_total": 56.2,
-      "delta": 0.0,
+      "delta": -3.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -2246,8 +2243,8 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 41.2,
-          "action_engine": "监控不投入",
+          "total": 38.2,
+          "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
             "reddit"
@@ -2256,9 +2253,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 41.2,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 38.2,
+          "action_engine": "暂不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -2277,32 +2274,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 20.51,
+      "trends_level_raw": 16.0,
+      "trends_level_note": "7d 均值 16.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 4,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -383,
+      "launch_days": -384,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2313,14 +2308,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -1.2,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 20.51,
+        "rise": -22.1,
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 20.5 · 7d -22.1%"
       }
     },
     {
@@ -2345,7 +2340,7 @@
       "note": "8月收入环比增37%，赛季制更新频繁",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -2353,17 +2348,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 1.51,
+            "raw": 1.2,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 1.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -2395,7 +2390,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -2451,7 +2446,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -294,
+          "value": -295,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -2525,19 +2520,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 1.51,
+      "trends_level_raw": 1.2,
+      "trends_level_note": "7d 均值 1.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 15,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -294,
+      "launch_days": -295,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2548,14 +2543,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 1.51,
         "rise": -25.8,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 1.5 · 7d -25.8% · stale"
       }
     },
     {
@@ -2580,7 +2575,7 @@
       "note": "MAU增长明显，英文供给仍在建立",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -2588,17 +2583,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.0,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 1.7,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 2.8,
+            "note": "7d 均值 0.0 · 热锚「video games」2.8 单锚点定标（两锚跨度 1.1 < 15.0），游戏词低于本批分辨率下限"
           }
         },
         "reddit": {
@@ -2630,7 +2625,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -2686,7 +2681,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -196,
+          "value": -197,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -2760,19 +2755,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.0,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 热锚「video games」2.8 单锚点定标（两锚跨度 1.1 < 15.0），游戏词低于本批分辨率下限",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "single-high",
+      "trends_level_rank": 21,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 1.7,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 2.8,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -196,
+      "launch_days": -197,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2783,14 +2778,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 0.0,
         "rise": -8.4,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 0.0 · 7d -8.4% · stale"
       }
     },
     {
@@ -2806,7 +2801,7 @@
       "launch_date": null,
       "cn_guide_score": 1,
       "gap_level": "高",
-      "trends_7d": 5.3,
+      "trends_7d": -26.9,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -2815,25 +2810,26 @@
       "note": "2026-10-19 Steam 开启测试（末日搜打撤生存）；厂商 / 国服状态 / 上线档期均待确认 —— 本条来自新游候选发现层的人工确认",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": 5.3,
+          "available": true,
+          "value": -26.9,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 1838.89,
+            "raw": 50.9,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 1.7,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 2.8,
+            "note": "7d 均值 50.9 · 热锚「video games」2.8 单锚点定标（两锚跨度 1.1 < 15.0）"
           }
         },
         "reddit": {
@@ -2846,9 +2842,9 @@
         },
         "x_twitter": {
           "available": true,
-          "value": 11,
+          "value": 12,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 11 条",
+          "kind": "Bing News RSS 命中 12 条",
           "stale": false,
           "error": null,
           "tier": "P2"
@@ -2858,14 +2854,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 60,
+          "score": 0,
           "weight": 20,
-          "weighted": 12.0,
-          "value": 5.3,
+          "weighted": 0.0,
+          "value": -26.9,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -2882,12 +2878,12 @@
         {
           "key": "x_official",
           "label": "X 官方公告",
-          "score": 90,
+          "score": 100,
           "weight": 15,
-          "weighted": 13.5,
-          "value": 11,
+          "weighted": 15.0,
+          "value": 12,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 11 条",
+          "kind": "Bing News RSS 命中 12 条",
           "stale": false,
           "note": ""
         },
@@ -2928,10 +2924,10 @@
           "note": "无确定档期"
         }
       ],
-      "total": 60.0,
-      "prev_total": 61.5,
-      "delta": -1.5,
-      "action_engine": "做数据表占位",
+      "total": 49.5,
+      "prev_total": 60.0,
+      "delta": -10.5,
+      "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
       "days_tracked": 31,
@@ -2941,7 +2937,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 48.0,
+          "total": 49.5,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -2951,8 +2947,8 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 45.0,
-          "action_engine": "监控不投入",
+          "total": 34.5,
+          "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
             "reddit"
@@ -2961,9 +2957,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 46.5,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 34.5,
+          "action_engine": "暂不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -2982,30 +2978,28 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
-        "Bing News RSS 命中 11 条"
+        "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 1838.89,
+      "trends_level_raw": 50.9,
+      "trends_level_note": "7d 均值 50.9 · 热锚「video games」2.8 单锚点定标（两锚跨度 1.1 < 15.0）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "single-high",
+      "trends_level_rank": 1,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 1.7,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
-      "x_state": 11,
+      "trends_anchor_high_raw": 2.8,
+      "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
       "overseas_supply": null,
@@ -3018,14 +3012,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": 5.3,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "harvest",
+        "label": "收割长尾",
+        "rank": 3,
+        "water": 1838.89,
+        "rise": -26.9,
+        "trend": "falling",
+        "water_band": "head",
+        "note": "水位 1838.9 · 7d -26.9% · 头部"
       }
     },
     {
@@ -3041,7 +3035,7 @@
       "launch_date": "2026-05-19",
       "cn_guide_score": 4,
       "gap_level": "低",
-      "trends_7d": -14.3,
+      "trends_7d": 12.7,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -3050,25 +3044,26 @@
       "note": "吉比特自研、雷霆游戏发行；欧美版（Sword x Staff）2026-05-19 已上线，上线首月同时位于 10+ 区域 App Store 游戏畅销榜 Top50（美国均值 44、最高 26）；韩国/东南亚版计划 2026Q4 上线。cn_guide_score=4：17173 有全职业七转配装/技能替换攻略、九游攻略大全、游戏狗阵容推荐；gap_level=低：英文侧已有独立 wiki（sword-x-staff.wiki）与 BlueStacks 技能/Fantomon 攻略，供给较充分",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -14.3,
+          "available": true,
+          "value": 12.7,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 5.84,
+            "raw": 4.5,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 4.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3093,14 +3088,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 15,
+          "score": 60,
           "weight": 20,
-          "weighted": 3.0,
-          "value": -14.3,
+          "weighted": 12.0,
+          "value": 12.7,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -3156,16 +3151,16 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -197,
+          "value": -198,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 48.2,
+      "total": 57.2,
       "prev_total": 48.2,
-      "delta": 0.0,
+      "delta": 9.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -3186,8 +3181,8 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 33.2,
-          "action_engine": "暂不投入",
+          "total": 42.2,
+          "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
             "reddit"
@@ -3196,9 +3191,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 33.2,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 42.2,
+          "action_engine": "监控不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -3217,32 +3212,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 5.84,
+      "trends_level_raw": 4.5,
+      "trends_level_note": "7d 均值 4.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 11,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 2,
-      "launch_days": -197,
+      "launch_days": -198,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -3253,14 +3246,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -14.3,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "occupy",
+        "label": "优先占位",
+        "rank": 1,
+        "water": 5.84,
+        "rise": 12.7,
+        "trend": "rising",
+        "water_band": "low",
+        "note": "水位 5.8 · 7d +12.7%"
       }
     },
     {
@@ -3285,7 +3278,7 @@
       "note": "吉比特自研、雷霆游戏/LTGAMES GLOBAL 发行；亚洲服（台港澳）2025-11-27 已上线，欧美版计划 2026Q4 上线。英文名 Sword of Immortality 取自 LTGAMES GLOBAL 海外发行文案（SEAGM 商品页引用），欧美版上线后需复核；国内攻略成熟（TapTap 新手/职业/神通/法宝/资源全流程、九游副本阵容与掉落、官方玩法说明）",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -3293,17 +3286,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.0,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3335,7 +3328,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -3464,16 +3457,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.0,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 24,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -3490,11 +3483,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 0.0,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -3519,7 +3512,7 @@
       "note": "成都蛇夫座·日蚀边缘工作室（Eclipse Glow Games）研发自发，腾讯为主要投资方；PC/PS5/Xbox 买断单机，全球同步、无分区服；目前仅公布与线下试玩，暂无发售日（媒体预估 2026 秋—2027，非官方）。cn_guide_score=2：游侠只有攻略汇总与试玩向内容，无角色/配装/掉落/全流程；gap_level=高：仅粉丝 wiki 与 IGN 试玩，无 Game8/Fandom 完整攻略",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -3527,17 +3520,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 1.14,
+            "raw": 0.9,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.9 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3569,7 +3562,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -3633,8 +3626,8 @@
         }
       ],
       "total": 45.8,
-      "prev_total": 44.2,
-      "delta": 1.6,
+      "prev_total": 45.8,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -3698,16 +3691,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 1.14,
+      "trends_level_raw": 0.9,
+      "trends_level_note": "7d 均值 0.9 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 16,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 11,
       "gap_score": 9,
       "launch_days": null,
@@ -3724,11 +3717,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 1.14,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -3744,7 +3737,7 @@
       "launch_date": "2026-01-22",
       "cn_guide_score": 5,
       "gap_level": "低",
-      "trends_7d": -7.0,
+      "trends_7d": -35.9,
       "reddit_daily": 14,
       "x_mentions": null,
       "total_score": null,
@@ -3753,25 +3746,26 @@
       "note": "与已收录《明日方舟 / Arknights》是不同作品；2026-01-22 全球公测（PC/PS5/iOS/Android，国服同刻），Steam 版 2026-10-14 追加。cn_guide_score=5：17173 阵容构建与武器选择、GameKee 干员配队 wiki、NGA 养成速查+毕业面板、TapTap 攻略区完整；gap_level=低：arknightsendfield.wiki 武器调校/装备/日常、Game8 新手攻略、Epic 角色榜与工厂指南均已覆盖",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": -7.0,
+          "available": true,
+          "value": -35.9,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 12.2,
+            "raw": 9.5,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 9.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3796,14 +3790,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 15,
+          "score": 0,
           "weight": 20,
-          "weighted": 3.0,
-          "value": -7.0,
+          "weighted": 0.0,
+          "value": -35.9,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -3859,16 +3853,16 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -314,
+          "value": -315,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 49.0,
+      "total": 46.0,
       "prev_total": 49.0,
-      "delta": 0.0,
+      "delta": -3.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -3889,7 +3883,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 37.0,
+          "total": 34.0,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -3899,9 +3893,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 34.0,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 31.0,
+          "action_engine": "暂不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -3920,32 +3914,30 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 12.2,
+      "trends_level_raw": 9.5,
+      "trends_level_note": "7d 均值 9.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 8,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 2,
-      "launch_days": -314,
+      "launch_days": -315,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -3956,14 +3948,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": -7.0,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 12.2,
+        "rise": -35.9,
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 12.2 · 7d -35.9%"
       }
     },
     {
@@ -3979,7 +3971,7 @@
       "launch_date": null,
       "cn_guide_score": 3,
       "gap_level": "高",
-      "trends_7d": 39.5,
+      "trends_7d": -62.8,
       "reddit_daily": 5,
       "x_mentions": null,
       "total_score": null,
@@ -3988,25 +3980,26 @@
       "note": "蛮啾网络研发并全球自发，韩国由 NEXON 代理；亚洲区多轮 CBT（国服「旅迹测试」2026-10-07 结束），英文版 OBT 官方定于 2027 夏季、亚洲区本体 2026 年内。cn_guide_score=3：TapTap 三测开荒强度榜/配队/常驻自选、游侠角色技能，但均为测试版，缺掉落表与公测全流程；gap_level=高：Game8 仅有发售时间页，无英文角色/配装/掉落 wiki",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
-          "available": false,
-          "value": 39.5,
+          "available": true,
+          "value": -62.8,
           "origin": "Google Trends",
-          "kind": "stale（沿用本款上次有效值）",
-          "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "kind": "P1 主源",
+          "stale": false,
+          "error": null,
+          "tier": "P1",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 16.72,
+            "raw": 13.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 13.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4031,14 +4024,14 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 100,
+          "score": 0,
           "weight": 20,
-          "weighted": 20.0,
-          "value": 39.5,
+          "weighted": 0.0,
+          "value": -62.8,
           "origin": "Google Trends",
-          "kind": "stale（沿用上次有效值）",
-          "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "kind": "P1 主源",
+          "stale": false,
+          "note": ""
         },
         {
           "key": "reddit",
@@ -4101,10 +4094,10 @@
           "note": "无确定档期"
         }
       ],
-      "total": 71.0,
+      "total": 51.0,
       "prev_total": 71.0,
-      "delta": 0.0,
-      "action_engine": "做数据表占位",
+      "delta": -20.0,
+      "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
       "days_tracked": 31,
@@ -4124,8 +4117,8 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 62.0,
-          "action_engine": "做数据表占位",
+          "total": 42.0,
+          "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
             "reddit"
@@ -4134,9 +4127,9 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 56.0,
-          "action_engine": "人工复核（P1 全部不可用）",
-          "confidence": "低",
+          "total": 36.0,
+          "action_engine": "暂不投入",
+          "confidence": "中",
           "stale_sources": [
             "x_twitter"
           ]
@@ -4155,29 +4148,27 @@
         }
       ],
       "sources_used": [
-        "Trends（stale）",
+        "P1·Trends",
         "Reddit（stale）",
         "P2·X"
       ],
       "fallbacks": [
-        "Fallback: Trends（沿用上次值）",
         "Fallback: Reddit（沿用上次值）",
         "Bing News RSS 命中 12 条"
       ],
       "stale_sources": [
-        "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 16.72,
+      "trends_level_raw": 13.0,
+      "trends_level_note": "7d 均值 13.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 5,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -4187,8 +4178,16 @@
       "guide_saturated": false,
       "guide_supply_kind": "none",
       "keywords_count": 0,
-      "cn_media_count": 1,
+      "cn_media_count": 2,
       "cn_media_titles": [
+        {
+          "source": "cn_media_chuapp",
+          "label": "触乐",
+          "title": "我与《蓝色星原：旅谣》的十年之约",
+          "url": "http://www.chuapp.com/article/291805.html",
+          "published": "2026-12-02",
+          "hit": "蓝色星原：旅谣"
+        },
         {
           "source": "cn_media_chuapp",
           "label": "触乐",
@@ -4200,14 +4199,14 @@
       ],
       "stale": true,
       "opportunity": {
-        "key": "unknown",
-        "label": "象限未知",
-        "rank": 7,
-        "water": null,
-        "rise": 39.5,
-        "trend": null,
-        "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 16.72,
+        "rise": -62.8,
+        "trend": "falling",
+        "water_band": "low",
+        "note": "水位 16.7 · 7d -62.8%"
       }
     },
     {
@@ -4232,7 +4231,7 @@
       "note": "腾讯天美研发，海外预计 Level Infinite 发行（未官宣）；国服 PC 2026-04-10、移动端 2026-04-17 已上线，海外仅 gamescom 线下试玩、档期未公布（德媒预估 2027，非官方）。cn_guide_score=5：17173 开服保姆攻略/终极攻略/装备属性与最佳搭配，游侠配装与强度提升，角色/装备/副本掉落齐全；gap_level=高：仅 thegameswiki 与 MuMu 零散指南，无 Game8/IGN 完整攻略",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -4240,17 +4239,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.0,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4282,7 +4281,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -4411,16 +4410,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.0,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 23,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -4437,11 +4436,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 0.0,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -4466,7 +4465,7 @@
       "note": "Hunter Studio 自研、Steam 自发（EA 2024-07-25，1.0 2026-06-10）；国服手游由雷霆游戏发行，2026-10-21 公测。cn_guide_score=4：TapTap 武器/装备攻略与提灯召唤流 build、游侠近战武器及附魔推荐，缺系统化全掉落表；gap_level=中：Game8 有 EA 评测、allthings.how 全成就指南、Steam 社区指南，但无 Game8 wiki/Fandom 完整数据库",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -4474,17 +4473,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.02,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4516,7 +4515,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -4572,7 +4571,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -175,
+          "value": -176,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -4645,19 +4644,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.02,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 20,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -175,
+      "launch_days": -176,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -4671,11 +4670,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 0.02,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -4700,7 +4699,7 @@
       "note": "腾讯开放世界 RPG，前网易制作人带队，2026-10-21 22 分钟实机首曝，登陆 PS5/Xbox/PC；英文名为暂定拼音，官方公布后需复核。需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -4708,17 +4707,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 限流/异常：The request failed: Google returned a response with code 429",
+          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": null,
-            "raw": null,
+            "value": 0.03,
+            "raw": 0.0,
             "stale": false,
-            "note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
-            "mode": null,
+            "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": null,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": null
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4750,7 +4749,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 限流/异常：The request failed: Google returned a response with code 429"
+          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -4879,16 +4878,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": null,
-      "trends_level_raw": null,
-      "trends_level_note": "水位不可用：批次异常 The request failed: Google returned a response with code 429",
+      "trends_level": 0.03,
+      "trends_level_raw": 0.0,
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
-      "trends_level_mode": null,
-      "trends_level_rank": null,
+      "trends_level_mode": "dual",
+      "trends_level_rank": 19,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": null,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": null,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 10,
       "gap_score": 6,
       "launch_days": null,
@@ -4905,11 +4904,11 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": null,
+        "water": 0.03,
         "rise": null,
         "trend": null,
         "water_band": null,
-        "note": "无搜索水位：无法判断需求规模"
+        "note": "无 Trends 7d 变化率：无法判断时机"
       }
     },
     {
@@ -4925,7 +4924,7 @@
       "launch_date": null,
       "cn_guide_score": 1,
       "gap_level": "中",
-      "trends_7d": 2.1,
+      "trends_7d": -30.1,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -4934,26 +4933,26 @@
       "note": "候选来源：趣加 FunPlus｜FunPlus《伊莫》全球同步开服，米哈游新作发布预告！｜2026-09-24 08:08｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ada43390b194fd9b11d7ec7d70924d0&url=https%3a%2f%2fm.sohu.com%2fa%2f1080206921_122004016&c=15403086876617453334&mkt=en-us\n需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": true,
-          "value": 2.1,
+          "value": -30.1,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 36.72,
-            "raw": 29.4,
+            "value": 36.6,
+            "raw": 28.5,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 40.1,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 65.2,
-            "note": "7d 均值 29.4 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 28.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4966,9 +4965,9 @@
         },
         "x_twitter": {
           "available": true,
-          "value": 10,
+          "value": 11,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 10 条",
+          "kind": "Bing News RSS 命中 11 条",
           "stale": false,
           "error": null,
           "tier": "P2"
@@ -4978,10 +4977,10 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 30,
+          "score": 0,
           "weight": 20,
-          "weighted": 6.0,
-          "value": 2.1,
+          "weighted": 0.0,
+          "value": -30.1,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5002,12 +5001,12 @@
         {
           "key": "x_official",
           "label": "X 官方公告",
-          "score": 80,
+          "score": 90,
           "weight": 15,
-          "weighted": 12.0,
-          "value": 10,
+          "weighted": 13.5,
+          "value": 11,
           "origin": "Bing News RSS",
-          "kind": "Bing News RSS 命中 10 条",
+          "kind": "Bing News RSS 命中 11 条",
           "stale": false,
           "note": ""
         },
@@ -5048,9 +5047,9 @@
           "note": "无确定档期"
         }
       ],
-      "total": 46.5,
-      "prev_total": 63.5,
-      "delta": -17.0,
+      "total": 42.0,
+      "prev_total": 46.5,
+      "delta": -4.5,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -5061,7 +5060,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 40.5,
+          "total": 42.0,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -5071,7 +5070,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 31.5,
+          "total": 27.0,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -5081,7 +5080,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 34.5,
+          "total": 28.5,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -5108,22 +5107,22 @@
       ],
       "fallbacks": [
         "Fallback: Reddit（沿用上次值）",
-        "Bing News RSS 命中 10 条"
+        "Bing News RSS 命中 11 条"
       ],
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 36.72,
-      "trends_level_raw": 29.4,
-      "trends_level_note": "7d 均值 29.4 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 36.6,
+      "trends_level_raw": 28.5,
+      "trends_level_note": "7d 均值 28.5 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 1,
+      "trends_level_rank": 3,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 40.1,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 65.2,
-      "x_state": 10,
+      "trends_anchor_high_raw": 63.1,
+      "x_state": 11,
       "gap_score": 6,
       "launch_days": null,
       "overseas_supply": null,
@@ -5136,14 +5135,14 @@
       "cn_media_titles": [],
       "stale": true,
       "opportunity": {
-        "key": "watch",
-        "label": "只监控",
-        "rank": 5,
-        "water": 36.72,
-        "rise": 2.1,
-        "trend": "flat",
+        "key": "cooling",
+        "label": "不投入",
+        "rank": 6,
+        "water": 36.6,
+        "rise": -30.1,
+        "trend": "falling",
         "water_band": "low",
-        "note": "水位 36.7 · 7d +2.1%"
+        "note": "水位 36.6 · 7d -30.1%"
       }
     },
     {
@@ -5168,7 +5167,7 @@
       "note": "2026-04-29 全球同步公测（PC/移动/PS5/Mac/Epic）；海外攻略生态已成熟，Reddit 实测约 24 篇，供给缺口机会已过，主要看版本节点声量",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": false,
@@ -5178,15 +5177,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 2.6,
+            "value": 2.71,
             "raw": 2.1,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 40.1,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 65.2,
-            "note": "7d 均值 2.1 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 2.1 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -5274,7 +5273,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -217,
+          "value": -218,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -5348,19 +5347,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 2.6,
+      "trends_level": 2.71,
       "trends_level_raw": 2.1,
-      "trends_level_note": "7d 均值 2.1 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 2.1 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 4,
+      "trends_level_rank": 12,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 40.1,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 65.2,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 2,
-      "launch_days": -217,
+      "launch_days": -218,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -5374,11 +5373,11 @@
         "key": "watch",
         "label": "只监控",
         "rank": 5,
-        "water": 2.6,
+        "water": 2.71,
         "rise": -2.6,
         "trend": "flat",
         "water_band": "low",
-        "note": "水位 2.6 · 7d -2.6% · stale"
+        "note": "水位 2.7 · 7d -2.6% · stale"
       }
     },
     {
@@ -5394,7 +5393,7 @@
       "launch_date": "2026-12-14",
       "cn_guide_score": 3,
       "gap_level": "高",
-      "trends_7d": 56.1,
+      "trends_7d": 20.9,
       "reddit_daily": 21,
       "x_mentions": null,
       "total_score": null,
@@ -5403,26 +5402,26 @@
       "note": "2026-10-31 官方宣布 2026-12-14 全球公测（PC/PS5/安卓/iOS 同步），全球预约量破 1000 万，入围 gamescom Best Mobile Game；入库日距上线 43 天，正处关键词占位峰值区。海外供给缺口未实测，gap_level 暂按高估，可采样后调整",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": true,
-          "value": 56.1,
+          "value": 20.9,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 12.05,
-            "raw": 9.7,
+            "value": 13.07,
+            "raw": 10.2,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 40.1,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 65.2,
-            "note": "7d 均值 9.7 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 10.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -5450,7 +5449,7 @@
           "score": 100,
           "weight": 20,
           "weighted": 20.0,
-          "value": 56.1,
+          "value": 20.9,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5507,19 +5506,19 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 55.0,
+          "score": 54.2,
           "weight": 15,
-          "weighted": 8.25,
-          "value": 12,
+          "weighted": 8.13,
+          "value": 11,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
-          "note": "距上线 12 天"
+          "note": "距上线 11 天"
         }
       ],
-      "total": 80.8,
-      "prev_total": 82.5,
-      "delta": -1.7,
+      "total": 80.6,
+      "prev_total": 80.8,
+      "delta": -0.2,
       "action_engine": "抢首发攻略",
       "action_basis": "规则引擎",
       "base_score_applied": false,
@@ -5530,7 +5529,7 @@
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 60.8,
+          "total": 60.6,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5540,7 +5539,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 67.2,
+          "total": 67.1,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5550,7 +5549,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 67.2,
+          "total": 67.1,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5560,7 +5559,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 33.8,
+          "total": 33.6,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -5582,19 +5581,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 12.05,
-      "trends_level_raw": 9.7,
-      "trends_level_note": "7d 均值 9.7 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 13.07,
+      "trends_level_raw": 10.2,
+      "trends_level_note": "7d 均值 10.2 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 2,
+      "trends_level_rank": 7,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 40.1,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 65.2,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 11,
       "gap_score": 9,
-      "launch_days": 12,
+      "launch_days": 11,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -5608,11 +5607,11 @@
         "key": "occupy",
         "label": "优先占位",
         "rank": 1,
-        "water": 12.05,
-        "rise": 56.1,
+        "water": 13.07,
+        "rise": 20.9,
         "trend": "rising",
         "water_band": "low",
-        "note": "水位 12.1 · 7d +56.1%"
+        "note": "水位 13.1 · 7d +20.9%"
       }
     },
     {
@@ -5628,7 +5627,7 @@
       "launch_date": null,
       "cn_guide_score": 1,
       "gap_level": "中",
-      "trends_7d": -51.4,
+      "trends_7d": -51.2,
       "reddit_daily": 19,
       "x_mentions": null,
       "total_score": null,
@@ -5637,26 +5636,26 @@
       "note": "候选来源：米哈游｜《崩坏：因缘精灵》上线在即，米哈游能否破局二次元捉宠新赛道？｜2026-11-05 19:02｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aed3da055dc421595585ae4f6549419&url=https%3a%2f%2fwww.sohu.com%2fa%2f1097673184_122066679&c=623317353749551992&mkt=en-us\n需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-03",
       "signals": {
         "trends": {
           "available": true,
-          "value": -51.4,
+          "value": -51.2,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 2.75,
-            "raw": 2.2,
+            "value": 2.19,
+            "raw": 1.7,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 40.1,
+            "anchor_low_raw": 38.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 65.2,
-            "note": "7d 均值 2.2 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 63.1,
+            "note": "7d 均值 1.7 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -5684,7 +5683,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -51.4,
+          "value": -51.2,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5757,7 +5756,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 26,
+      "days_tracked": 27,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -5816,16 +5815,16 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 2.75,
-      "trends_level_raw": 2.2,
-      "trends_level_note": "7d 均值 2.2 · 冷锚「mobile game」40.1 / 热锚「video games」65.2 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 2.19,
+      "trends_level_raw": 1.7,
+      "trends_level_note": "7d 均值 1.7 · 冷锚「mobile game」38.9 / 热锚「video games」63.1 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 3,
+      "trends_level_rank": 13,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 40.1,
+      "trends_anchor_low_raw": 38.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 65.2,
+      "trends_anchor_high_raw": 63.1,
       "x_state": 12,
       "gap_score": 6,
       "launch_days": null,
@@ -5835,27 +5834,18 @@
       "guide_saturated": false,
       "guide_supply_kind": "none",
       "keywords_count": 0,
-      "cn_media_count": 1,
-      "cn_media_titles": [
-        {
-          "source": "cn_media_chuapp",
-          "label": "触乐",
-          "title": "《崩坏：因缘精灵》终于要回答“那个问题”了",
-          "url": "http://www.chuapp.com/article/291790.html",
-          "published": "2026-11-26",
-          "hit": "崩坏：因缘精灵"
-        }
-      ],
+      "cn_media_count": 0,
+      "cn_media_titles": [],
       "stale": true,
       "opportunity": {
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 2.75,
-        "rise": -51.4,
+        "water": 2.19,
+        "rise": -51.2,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 2.8 · 7d -51.4%"
+        "note": "水位 2.2 · 7d -51.2%"
       }
     }
   ]
