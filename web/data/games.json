@@ -4,13 +4,13 @@
     "title": "中国游戏厂商海外信息差监控",
     "subtitle": "20 款国产游戏 × 50 个英文 SEO 关键词 · 每日巡检 · 含 P1→P2→P3 回退逻辑",
     "schema_version": 1,
-    "generated_at_cst": "2026-12-16 20:42:58",
+    "generated_at_cst": "2026-12-17 15:34:25",
     "data_mode": "live",
     "spec_sha": "9cd00c7db5c7eaadc02f7596ffc2cb436a7f30f71b359e7206365c9016898d5d",
     "network": false,
     "probe_detail": "P1 不可达（3s 探测超时被拒），P2 可达（Bing News RSS）",
     "alert": null,
-    "duration_sec": 1699.4,
+    "duration_sec": 1702.3,
     "counts": {
       "games": 24,
       "p0": 2,
@@ -200,10 +200,10 @@
       {
         "key": "cn_media_chuapp",
         "label": "触乐",
-        "ok": false,
-        "items": 0,
-        "matched": 0,
-        "error": "请求失败：HTTP 502"
+        "ok": true,
+        "items": 15,
+        "matched": 3,
+        "error": null
       }
     ]
   },
@@ -230,7 +230,7 @@
       "note": "国际服先上线，国服2027+，时间窗口最干净",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -240,15 +240,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 3.79,
-            "raw": 0.5,
+            "value": 3.22,
+            "raw": 0.4,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 8.0,
+            "anchor_low_raw": 7.7,
             "anchor_high": "video games",
-            "anchor_high_raw": 12.2,
-            "note": "7d 均值 0.5 · 热锚「video games」12.2 单锚点定标（两锚跨度 4.2 < 15.0）"
+            "anchor_high_raw": 11.8,
+            "note": "7d 均值 0.4 · 热锚「video games」11.8 单锚点定标（两锚跨度 4.1 < 15.0）"
           }
         },
         "reddit": {
@@ -333,30 +333,30 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 17.0,
+          "score": 16.4,
           "weight": 15,
-          "weighted": 2.55,
-          "value": -48,
+          "weighted": 2.46,
+          "value": -49,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 54.3,
-      "prev_total": 54.5,
-      "delta": -0.2,
+      "total": 54.2,
+      "prev_total": 54.3,
+      "delta": -0.1,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 54.3,
+          "total": 54.2,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -366,7 +366,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 39.3,
+          "total": 39.2,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -376,7 +376,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 39.3,
+          "total": 39.2,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -386,7 +386,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 24.3,
+          "total": 24.2,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -410,19 +410,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 3.79,
-      "trends_level_raw": 0.5,
-      "trends_level_note": "7d 均值 0.5 · 热锚「video games」12.2 单锚点定标（两锚跨度 4.2 < 15.0）",
+      "trends_level": 3.22,
+      "trends_level_raw": 0.4,
+      "trends_level_note": "7d 均值 0.4 · 热锚「video games」11.8 单锚点定标（两锚跨度 4.1 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
       "trends_level_rank": 11,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 8.0,
+      "trends_anchor_low_raw": 7.7,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 12.2,
+      "trends_anchor_high_raw": 11.8,
       "x_state": 12,
       "gap_score": 9,
-      "launch_days": -48,
+      "launch_days": -49,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -436,11 +436,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 3.79,
+        "water": 3.22,
         "rise": -25.2,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 3.8 · 7d -25.2% · stale"
+        "note": "水位 3.2 · 7d -25.2% · stale"
       }
     },
     {
@@ -456,7 +456,7 @@
       "launch_date": "2026-10-29",
       "cn_guide_score": 4,
       "gap_level": "中",
-      "trends_7d": -47.3,
+      "trends_7d": -56.8,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -465,26 +465,26 @@
       "note": "PC/PS5买断，发售期爆发，长尾有限",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -47.3,
+          "value": -56.8,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 58.37,
-            "raw": 7.1,
+            "value": 57.42,
+            "raw": 6.8,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 8.0,
+            "anchor_low_raw": 7.7,
             "anchor_high": "video games",
-            "anchor_high_raw": 12.2,
-            "note": "7d 均值 7.1 · 热锚「video games」12.2 单锚点定标（两锚跨度 4.2 < 15.0）"
+            "anchor_high_raw": 11.8,
+            "note": "7d 均值 6.8 · 热锚「video games」11.8 单锚点定标（两锚跨度 4.1 < 15.0）"
           }
         },
         "reddit": {
@@ -512,7 +512,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -47.3,
+          "value": -56.8,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -569,30 +569,30 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 17.0,
+          "score": 16.4,
           "weight": 15,
-          "weighted": 2.55,
-          "value": -48,
+          "weighted": 2.46,
+          "value": -49,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 55.8,
-      "prev_total": 76.0,
-      "delta": -20.2,
+      "total": 55.7,
+      "prev_total": 55.8,
+      "delta": -0.1,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 55.8,
+          "total": 55.7,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -602,7 +602,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 40.8,
+          "total": 40.7,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -612,7 +612,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 40.8,
+          "total": 40.7,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -622,7 +622,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 25.8,
+          "total": 25.7,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -644,37 +644,54 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 58.37,
-      "trends_level_raw": 7.1,
-      "trends_level_note": "7d 均值 7.1 · 热锚「video games」12.2 单锚点定标（两锚跨度 4.2 < 15.0）",
+      "trends_level": 57.42,
+      "trends_level_raw": 6.8,
+      "trends_level_note": "7d 均值 6.8 · 热锚「video games」11.8 单锚点定标（两锚跨度 4.1 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
       "trends_level_rank": 4,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 8.0,
+      "trends_anchor_low_raw": 7.7,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 12.2,
+      "trends_anchor_high_raw": 11.8,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -48,
+      "launch_days": -49,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
       "guide_saturated": false,
       "guide_supply_kind": "none",
       "keywords_count": 7,
-      "cn_media_count": 0,
-      "cn_media_titles": [],
+      "cn_media_count": 2,
+      "cn_media_titles": [
+        {
+          "source": "cn_media_chuapp",
+          "label": "触乐",
+          "title": "触乐本周行业大事：《影之刃零》获TGA最佳动作游戏，腾讯拟向育碧体系追加投资4.48亿欧元，知名游戏人麻枝准去世",
+          "url": "http://www.chuapp.com/article/291842.html",
+          "published": "2026-12-12",
+          "hit": "影之刃零"
+        },
+        {
+          "source": "cn_media_chuapp",
+          "label": "触乐",
+          "title": "TGA2026揭晓：《GTA6》大满贯，《影之刃零》获最佳动作游戏",
+          "url": "http://www.chuapp.com/article/291841.html",
+          "published": "2026-12-11",
+          "hit": "影之刃零"
+        }
+      ],
       "stale": true,
       "opportunity": {
         "key": "harvest",
         "label": "收割长尾",
         "rank": 3,
-        "water": 58.37,
-        "rise": -47.3,
+        "water": 57.42,
+        "rise": -56.8,
         "trend": "falling",
         "water_band": "high",
-        "note": "水位 58.4 · 7d -47.3%"
+        "note": "水位 57.4 · 7d -56.8%"
       }
     },
     {
@@ -699,7 +716,7 @@
       "note": "国际服首测中，正式服节奏未定",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -714,10 +731,10 @@
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 22.3,
+            "anchor_low_raw": 20.3,
             "anchor_high": "video games",
-            "anchor_high_raw": 34.1,
-            "note": "7d 均值 0.0 · 热锚「video games」34.1 单锚点定标（两锚跨度 11.8 < 15.0），游戏词低于本批分辨率下限"
+            "anchor_high_raw": 31.1,
+            "note": "7d 均值 0.0 · 热锚「video games」31.1 单锚点定标（两锚跨度 10.8 < 15.0），游戏词低于本批分辨率下限"
           }
         },
         "reddit": {
@@ -818,7 +835,7 @@
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -880,14 +897,14 @@
       ],
       "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 热锚「video games」34.1 单锚点定标（两锚跨度 11.8 < 15.0），游戏词低于本批分辨率下限",
+      "trends_level_note": "7d 均值 0.0 · 热锚「video games」31.1 单锚点定标（两锚跨度 10.8 < 15.0），游戏词低于本批分辨率下限",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
-      "trends_level_rank": 22,
+      "trends_level_rank": 21,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 22.3,
+      "trends_anchor_low_raw": 20.3,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 34.1,
+      "trends_anchor_high_raw": 31.1,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -924,7 +941,7 @@
       "launch_date": null,
       "cn_guide_score": 3,
       "gap_level": "高",
-      "trends_7d": -25.8,
+      "trends_7d": -31.7,
       "reddit_daily": 13,
       "x_mentions": null,
       "total_score": null,
@@ -933,26 +950,26 @@
       "note": "生活模拟类，海外未上线，提前建内容库",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -25.8,
+          "value": -31.7,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 195.12,
-            "raw": 66.5,
+            "value": 188.31,
+            "raw": 58.5,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 22.3,
+            "anchor_low_raw": 20.3,
             "anchor_high": "video games",
-            "anchor_high_raw": 34.1,
-            "note": "7d 均值 66.5 · 热锚「video games」34.1 单锚点定标（两锚跨度 11.8 < 15.0）"
+            "anchor_high_raw": 31.1,
+            "note": "7d 均值 58.5 · 热锚「video games」31.1 单锚点定标（两锚跨度 10.8 < 15.0）"
           }
         },
         "reddit": {
@@ -980,7 +997,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -25.8,
+          "value": -31.7,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -1048,12 +1065,12 @@
         }
       ],
       "total": 52.5,
-      "prev_total": 55.5,
-      "delta": -3.0,
+      "prev_total": 52.5,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -1112,16 +1129,16 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 195.12,
-      "trends_level_raw": 66.5,
-      "trends_level_note": "7d 均值 66.5 · 热锚「video games」34.1 单锚点定标（两锚跨度 11.8 < 15.0）",
+      "trends_level": 188.31,
+      "trends_level_raw": 58.5,
+      "trends_level_note": "7d 均值 58.5 · 热锚「video games」31.1 单锚点定标（两锚跨度 10.8 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
       "trends_level_rank": 3,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 22.3,
+      "trends_anchor_low_raw": 20.3,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 34.1,
+      "trends_anchor_high_raw": 31.1,
       "x_state": 11,
       "gap_score": 9,
       "launch_days": null,
@@ -1138,11 +1155,11 @@
         "key": "harvest",
         "label": "收割长尾",
         "rank": 3,
-        "water": 195.12,
-        "rise": -25.8,
+        "water": 188.31,
+        "rise": -31.7,
         "trend": "falling",
         "water_band": "head",
-        "note": "水位 195.1 · 7d -25.8% · 头部"
+        "note": "水位 188.3 · 7d -31.7% · 头部"
       }
     },
     {
@@ -1167,7 +1184,7 @@
       "note": "写实奇幻共斗新作，全球预约已开",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -1177,15 +1194,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 0.22,
-            "raw": 0.1,
+            "value": 0.29,
+            "raw": 0.2,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.1 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.2 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1286,7 +1303,7 @@
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -1347,16 +1364,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 0.22,
-      "trends_level_raw": 0.1,
-      "trends_level_note": "7d 均值 0.1 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 0.29,
+      "trends_level_raw": 0.2,
+      "trends_level_note": "7d 均值 0.2 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 18,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -1373,11 +1390,11 @@
         "key": "occupy",
         "label": "优先占位",
         "rank": 1,
-        "water": 0.22,
+        "water": 0.29,
         "rise": 187.5,
         "trend": "rising",
         "water_band": "low",
-        "note": "水位 0.2 · 7d +187.5% · stale"
+        "note": "水位 0.3 · 7d +187.5% · stale"
       }
     },
     {
@@ -1394,7 +1411,7 @@
       "launch_date": "2027-01-15",
       "cn_guide_score": 1,
       "gap_level": "高",
-      "trends_7d": -41.4,
+      "trends_7d": -35.1,
       "reddit_daily": 11,
       "x_mentions": null,
       "total_score": null,
@@ -1403,26 +1420,26 @@
       "note": "都市开放世界RPG，定档明确",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -41.4,
+          "value": -35.1,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 42.16,
-            "raw": 25.9,
+            "value": 36.8,
+            "raw": 23.4,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 25.9 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 23.4 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1450,7 +1467,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -41.4,
+          "value": -35.1,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -1507,30 +1524,30 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 70.0,
+          "score": 69.2,
           "weight": 15,
-          "weighted": 10.5,
-          "value": 30,
+          "weighted": 10.38,
+          "value": 29,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
-          "note": "距上线 30 天"
+          "note": "距上线 29 天"
         }
       ],
-      "total": 55.5,
-      "prev_total": 55.7,
-      "delta": -0.2,
+      "total": 55.4,
+      "prev_total": 55.5,
+      "delta": -0.1,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 55.5,
+          "total": 55.4,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -1540,7 +1557,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 43.5,
+          "total": 43.4,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -1550,7 +1567,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 40.5,
+          "total": 40.4,
           "action_engine": "监控不投入",
           "confidence": "中",
           "stale_sources": [
@@ -1560,7 +1577,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 28.5,
+          "total": 28.4,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -1582,19 +1599,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 42.16,
-      "trends_level_raw": 25.9,
-      "trends_level_note": "7d 均值 25.9 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 36.8,
+      "trends_level_raw": 23.4,
+      "trends_level_note": "7d 均值 23.4 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 6,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
-      "launch_days": 30,
+      "launch_days": 29,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -1608,11 +1625,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 42.16,
-        "rise": -41.4,
+        "water": 36.8,
+        "rise": -35.1,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 42.2 · 7d -41.4%"
+        "note": "水位 36.8 · 7d -35.1%"
       }
     },
     {
@@ -1637,7 +1654,7 @@
       "note": "国内运营10年攻略极成熟，海外刚宣布",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -1647,15 +1664,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 1.81,
+            "value": 1.78,
             "raw": 1.1,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 1.1 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 1.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1756,7 +1773,7 @@
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -1817,16 +1834,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 1.81,
+      "trends_level": 1.78,
       "trends_level_raw": 1.1,
-      "trends_level_note": "7d 均值 1.1 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 1.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 14,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 11,
       "gap_score": 9,
       "launch_days": null,
@@ -1843,7 +1860,7 @@
         "key": "watch",
         "label": "只监控",
         "rank": 5,
-        "water": 1.81,
+        "water": 1.78,
         "rise": 0.0,
         "trend": "flat",
         "water_band": "low",
@@ -1872,7 +1889,7 @@
       "note": "11月4日终局测试，国内预约3000万+",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -1880,17 +1897,17 @@
           "origin": "Google Trends",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+          "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 0.71,
-            "raw": 0.4,
+            "value": 0.87,
+            "raw": 0.6,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.4 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -1922,7 +1939,7 @@
           "origin": "Google Trends",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
+          "note": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -1991,7 +2008,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -2052,16 +2069,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 0.71,
-      "trends_level_raw": 0.4,
-      "trends_level_note": "7d 均值 0.4 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 0.87,
+      "trends_level_raw": 0.6,
+      "trends_level_note": "7d 均值 0.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 17,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -2071,18 +2088,27 @@
       "guide_saturated": false,
       "guide_supply_kind": "none",
       "keywords_count": 2,
-      "cn_media_count": 0,
-      "cn_media_titles": [],
+      "cn_media_count": 1,
+      "cn_media_titles": [
+        {
+          "source": "cn_media_chuapp",
+          "label": "触乐",
+          "title": "预下载登顶免费榜，四年之后，异人之下游戏“卷土重来”",
+          "url": "http://www.chuapp.com/article/291851.html",
+          "published": "2026-12-15",
+          "hit": "异人之下"
+        }
+      ],
       "stale": true,
       "opportunity": {
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 0.71,
+        "water": 0.87,
         "rise": -34.8,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 0.7 · 7d -34.8% · stale"
+        "note": "水位 0.9 · 7d -34.8% · stale"
       }
     },
     {
@@ -2098,7 +2124,7 @@
       "launch_date": "2025-11-14",
       "cn_guide_score": 4,
       "gap_level": "中",
-      "trends_7d": -44.6,
+      "trends_7d": -52.3,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -2107,26 +2133,26 @@
       "note": "海外已上线但英文攻略深度不够",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -44.6,
+          "value": -52.3,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 20.79,
-            "raw": 12.8,
+            "value": 20.45,
+            "raw": 13.0,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 12.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 13.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -2154,7 +2180,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -44.6,
+          "value": -52.3,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -2214,7 +2240,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -397,
+          "value": -398,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -2222,12 +2248,12 @@
         }
       ],
       "total": 53.2,
-      "prev_total": 73.2,
-      "delta": -20.0,
+      "prev_total": 53.2,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -2286,19 +2312,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 20.79,
-      "trends_level_raw": 12.8,
-      "trends_level_note": "7d 均值 12.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 20.45,
+      "trends_level_raw": 13.0,
+      "trends_level_note": "7d 均值 13.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 7,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -397,
+      "launch_days": -398,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2312,11 +2338,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 20.79,
-        "rise": -44.6,
+        "water": 20.45,
+        "rise": -52.3,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 20.8 · 7d -44.6%"
+        "note": "水位 20.4 · 7d -52.3%"
       }
     },
     {
@@ -2341,7 +2367,7 @@
       "note": "8月收入环比增37%，赛季制更新频繁",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -2351,15 +2377,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 1.53,
+            "value": 1.47,
             "raw": 0.9,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.9 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.9 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -2447,7 +2473,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -308,
+          "value": -309,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -2460,7 +2486,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -2521,19 +2547,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 1.53,
+      "trends_level": 1.47,
       "trends_level_raw": 0.9,
-      "trends_level_note": "7d 均值 0.9 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 0.9 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 15,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -308,
+      "launch_days": -309,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2547,7 +2573,7 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 1.53,
+        "water": 1.47,
         "rise": -25.8,
         "trend": "falling",
         "water_band": "low",
@@ -2576,7 +2602,7 @@
       "note": "MAU增长明显，英文供给仍在建立",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -2586,15 +2612,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 4.93,
+            "value": 5.5,
             "raw": 0.3,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 3.7,
+            "anchor_low_raw": 3.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 5.8,
-            "note": "7d 均值 0.3 · 热锚「video games」5.8 单锚点定标（两锚跨度 2.0 < 15.0）"
+            "anchor_high_raw": 6.0,
+            "note": "7d 均值 0.3 · 热锚「video games」6.0 单锚点定标（两锚跨度 2.1 < 15.0）"
           }
         },
         "reddit": {
@@ -2682,7 +2708,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -210,
+          "value": -211,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -2695,7 +2721,7 @@
       "action_engine": "暂不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -2756,19 +2782,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 4.93,
+      "trends_level": 5.5,
       "trends_level_raw": 0.3,
-      "trends_level_note": "7d 均值 0.3 · 热锚「video games」5.8 单锚点定标（两锚跨度 2.0 < 15.0）",
+      "trends_level_note": "7d 均值 0.3 · 热锚「video games」6.0 单锚点定标（两锚跨度 2.1 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
-      "trends_level_rank": 10,
+      "trends_level_rank": 9,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 3.7,
+      "trends_anchor_low_raw": 3.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 5.8,
+      "trends_anchor_high_raw": 6.0,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -210,
+      "launch_days": -211,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -2782,11 +2808,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 4.93,
+        "water": 5.5,
         "rise": -8.4,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 4.9 · 7d -8.4% · stale"
+        "note": "水位 5.5 · 7d -8.4% · stale"
       }
     },
     {
@@ -2802,7 +2828,7 @@
       "launch_date": null,
       "cn_guide_score": 1,
       "gap_level": "高",
-      "trends_7d": -5.3,
+      "trends_7d": -17.0,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -2811,26 +2837,26 @@
       "note": "2026-10-19 Steam 开启测试（末日搜打撤生存）；厂商 / 国服状态 / 上线档期均待确认 —— 本条来自新游候选发现层的人工确认",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -5.3,
+          "value": -17.0,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 956.67,
-            "raw": 55.1,
+            "value": 941.41,
+            "raw": 56.8,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 3.7,
+            "anchor_low_raw": 3.9,
             "anchor_high": "video games",
-            "anchor_high_raw": 5.8,
-            "note": "7d 均值 55.1 · 热锚「video games」5.8 单锚点定标（两锚跨度 2.0 < 15.0）"
+            "anchor_high_raw": 6.0,
+            "note": "7d 均值 56.8 · 热锚「video games」6.0 单锚点定标（两锚跨度 2.1 < 15.0）"
           }
         },
         "reddit": {
@@ -2858,7 +2884,7 @@
           "score": 15,
           "weight": 20,
           "weighted": 3.0,
-          "value": -5.3,
+          "value": -17.0,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -2926,12 +2952,12 @@
         }
       ],
       "total": 51.0,
-      "prev_total": 52.5,
-      "delta": -1.5,
+      "prev_total": 51.0,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -2990,16 +3016,16 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 956.67,
-      "trends_level_raw": 55.1,
-      "trends_level_note": "7d 均值 55.1 · 热锚「video games」5.8 单锚点定标（两锚跨度 2.0 < 15.0）",
+      "trends_level": 941.41,
+      "trends_level_raw": 56.8,
+      "trends_level_note": "7d 均值 56.8 · 热锚「video games」6.0 单锚点定标（两锚跨度 2.1 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
       "trends_level_rank": 1,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 3.7,
+      "trends_anchor_low_raw": 3.9,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 5.8,
+      "trends_anchor_high_raw": 6.0,
       "x_state": 11,
       "gap_score": 9,
       "launch_days": null,
@@ -3016,11 +3042,11 @@
         "key": "harvest",
         "label": "收割长尾",
         "rank": 3,
-        "water": 956.67,
-        "rise": -5.3,
+        "water": 941.41,
+        "rise": -17.0,
         "trend": "falling",
         "water_band": "head",
-        "note": "水位 956.7 · 7d -5.3% · 头部"
+        "note": "水位 941.4 · 7d -17.0% · 头部"
       }
     },
     {
@@ -3036,7 +3062,7 @@
       "launch_date": "2026-05-19",
       "cn_guide_score": 4,
       "gap_level": "低",
-      "trends_7d": -5.5,
+      "trends_7d": -17.4,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -3045,26 +3071,26 @@
       "note": "吉比特自研、雷霆游戏发行；欧美版（Sword x Staff）2026-05-19 已上线，上线首月同时位于 10+ 区域 App Store 游戏畅销榜 Top50（美国均值 44、最高 26）；韩国/东南亚版计划 2026Q4 上线。cn_guide_score=4：17173 有全职业七转配装/技能替换攻略、九游攻略大全、游戏狗阵容推荐；gap_level=低：英文侧已有独立 wiki（sword-x-staff.wiki）与 BlueStacks 技能/Fantomon 攻略，供给较充分",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -5.5,
+          "value": -17.4,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 4.94,
-            "raw": 3.0,
+            "value": 4.79,
+            "raw": 3.1,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 3.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 3.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3092,7 +3118,7 @@
           "score": 15,
           "weight": 20,
           "weighted": 3.0,
-          "value": -5.5,
+          "value": -17.4,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -3152,7 +3178,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -211,
+          "value": -212,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -3165,7 +3191,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -3224,19 +3250,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 4.94,
-      "trends_level_raw": 3.0,
-      "trends_level_note": "7d 均值 3.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 4.79,
+      "trends_level_raw": 3.1,
+      "trends_level_note": "7d 均值 3.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 9,
+      "trends_level_rank": 10,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 2,
-      "launch_days": -211,
+      "launch_days": -212,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -3250,11 +3276,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 4.94,
-        "rise": -5.5,
+        "water": 4.79,
+        "rise": -17.4,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 4.9 · 7d -5.5%"
+        "note": "水位 4.8 · 7d -17.4%"
       }
     },
     {
@@ -3279,7 +3305,7 @@
       "note": "吉比特自研、雷霆游戏/LTGAMES GLOBAL 发行；亚洲服（台港澳）2025-11-27 已上线，欧美版计划 2026Q4 上线。英文名 Sword of Immortality 取自 LTGAMES GLOBAL 海外发行文案（SEAGM 商品页引用），欧美版上线后需复核；国内攻略成熟（TapTap 新手/职业/神通/法宝/资源全流程、九游副本阵容与掉落、官方玩法说明）",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -3294,10 +3320,10 @@
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3398,7 +3424,7 @@
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -3460,14 +3486,14 @@
       ],
       "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 23,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -3513,7 +3539,7 @@
       "note": "成都蛇夫座·日蚀边缘工作室（Eclipse Glow Games）研发自发，腾讯为主要投资方；PC/PS5/Xbox 买断单机，全球同步、无分区服；目前仅公布与线下试玩，暂无发售日（媒体预估 2026 秋—2027，非官方）。cn_guide_score=2：游侠只有攻略汇总与试玩向内容，无角色/配装/掉落/全流程；gap_level=高：仅粉丝 wiki 与 IGN 试玩，无 Game8/Fandom 完整攻略",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -3523,15 +3549,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 4 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 1.06,
-            "raw": 0.7,
+            "value": 0.95,
+            "raw": 0.6,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.7 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3632,7 +3658,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -3692,16 +3718,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 1.06,
-      "trends_level_raw": 0.7,
-      "trends_level_note": "7d 均值 0.7 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 0.95,
+      "trends_level_raw": 0.6,
+      "trends_level_note": "7d 均值 0.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 16,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -3718,7 +3744,7 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": 1.06,
+        "water": 0.95,
         "rise": null,
         "trend": null,
         "water_band": null,
@@ -3738,7 +3764,7 @@
       "launch_date": "2026-01-22",
       "cn_guide_score": 5,
       "gap_level": "低",
-      "trends_7d": -17.0,
+      "trends_7d": -21.3,
       "reddit_daily": 14,
       "x_mentions": null,
       "total_score": null,
@@ -3747,26 +3773,26 @@
       "note": "与已收录《明日方舟 / Arknights》是不同作品；2026-01-22 全球公测（PC/PS5/iOS/Android，国服同刻），Steam 版 2026-10-14 追加。cn_guide_score=5：17173 阵容构建与武器选择、GameKee 干员配队 wiki、NGA 养成速查+毕业面板、TapTap 攻略区完整；gap_level=低：arknightsendfield.wiki 武器调校/装备/日常、Game8 新手攻略、Epic 角色榜与工厂指南均已覆盖",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -17.0,
+          "value": -21.3,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 7.84,
-            "raw": 4.8,
+            "value": 8.06,
+            "raw": 5.1,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 4.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 5.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -3791,10 +3817,10 @@
         {
           "key": "trends_rise",
           "label": "Trends 上升",
-          "score": 15,
+          "score": 0,
           "weight": 20,
-          "weighted": 3.0,
-          "value": -17.0,
+          "weighted": 0.0,
+          "value": -21.3,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -3854,20 +3880,20 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -328,
+          "value": -329,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 47.5,
-      "prev_total": 64.5,
-      "delta": -17.0,
+      "total": 44.5,
+      "prev_total": 47.5,
+      "delta": -3.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -3884,7 +3910,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 35.5,
+          "total": 32.5,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -3894,7 +3920,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 34.0,
+          "total": 31.0,
           "action_engine": "暂不投入",
           "confidence": "中",
           "stale_sources": [
@@ -3926,19 +3952,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 7.84,
-      "trends_level_raw": 4.8,
-      "trends_level_note": "7d 均值 4.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 8.06,
+      "trends_level_raw": 5.1,
+      "trends_level_note": "7d 均值 5.1 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 8,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 11,
       "gap_score": 2,
-      "launch_days": -328,
+      "launch_days": -329,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -3952,11 +3978,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 7.84,
-        "rise": -17.0,
+        "water": 8.06,
+        "rise": -21.3,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 7.8 · 7d -17.0%"
+        "note": "水位 8.1 · 7d -21.3%"
       }
     },
     {
@@ -3981,7 +4007,7 @@
       "note": "蛮啾网络研发并全球自发，韩国由 NEXON 代理；亚洲区多轮 CBT（国服「旅迹测试」2026-10-07 结束），英文版 OBT 官方定于 2027 夏季、亚洲区本体 2026 年内。cn_guide_score=3：TapTap 三测开荒强度榜/配队/常驻自选、游侠角色技能，但均为测试版，缺掉落表与公测全流程；gap_level=高：Game8 仅有发售时间页，无英文角色/配装/掉落 wiki",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -3991,15 +4017,15 @@
           "stale": true,
           "error": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 2.6,
+            "value": 2.44,
             "raw": 1.6,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 1.6 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 1.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4100,7 +4126,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -4161,16 +4187,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 2.6,
+      "trends_level": 2.44,
       "trends_level_raw": 1.6,
-      "trends_level_note": "7d 均值 1.6 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 1.6 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 13,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -4187,11 +4213,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 2.6,
+        "water": 2.44,
         "rise": -35.2,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 2.6 · 7d -35.2% · stale"
+        "note": "水位 2.4 · 7d -35.2% · stale"
       }
     },
     {
@@ -4216,7 +4242,7 @@
       "note": "腾讯天美研发，海外预计 Level Infinite 发行（未官宣）；国服 PC 2026-04-10、移动端 2026-04-17 已上线，海外仅 gamescom 线下试玩、档期未公布（德媒预估 2027，非官方）。cn_guide_score=5：17173 开服保姆攻略/终极攻略/装备属性与最佳搭配，游侠配装与强度提升，角色/装备/副本掉落齐全；gap_level=高：仅 thegameswiki 与 MuMu 零散指南，无 Game8/IGN 完整攻略",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -4224,17 +4250,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 0.01,
+            "value": 0.0,
             "raw": 0.0,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4266,7 +4292,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -4335,7 +4361,7 @@
       "action_engine": "做数据表占位",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -4395,16 +4421,16 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 0.01,
+      "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 20,
+      "trends_level_rank": 22,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 9,
       "launch_days": null,
@@ -4421,7 +4447,7 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": 0.01,
+        "water": 0.0,
         "rise": null,
         "trend": null,
         "water_band": null,
@@ -4450,7 +4476,7 @@
       "note": "Hunter Studio 自研、Steam 自发（EA 2024-07-25，1.0 2026-06-10）；国服手游由雷霆游戏发行，2026-10-21 公测。cn_guide_score=4：TapTap 武器/装备攻略与提灯召唤流 build、游侠近战武器及附魔推荐，缺系统化全掉落表；gap_level=中：Game8 有 EA 评测、allthings.how 全成就指南、Steam 社区指南，但无 Game8 wiki/Fandom 完整数据库",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -4458,17 +4484,17 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "error": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+          "error": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
           "level": {
-            "value": 0.02,
+            "value": 0.0,
             "raw": 0.0,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4500,7 +4526,7 @@
           "origin": "Google Trends",
           "kind": "Fallback: Google Search",
           "stale": true,
-          "note": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））"
+          "note": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））"
         },
         {
           "key": "reddit",
@@ -4556,7 +4582,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -189,
+          "value": -190,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -4569,7 +4595,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -4629,19 +4655,19 @@
         "trends",
         "reddit"
       ],
-      "trends_level": 0.02,
+      "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
-      "trends_level_rank": 19,
+      "trends_level_rank": 20,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 6,
-      "launch_days": -189,
+      "launch_days": -190,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -4655,7 +4681,7 @@
         "key": "unknown",
         "label": "象限未知",
         "rank": 7,
-        "water": 0.02,
+        "water": 0.0,
         "rise": null,
         "trend": null,
         "water_band": null,
@@ -4684,7 +4710,7 @@
       "note": "腾讯开放世界 RPG，前网易制作人带队，2026-10-21 22 分钟实机首曝，登陆 PS5/Xbox/PC；英文名为暂定拼音，官方公布后需复核。需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -4699,10 +4725,10 @@
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4711,7 +4737,7 @@
           "origin": "Reddit",
           "kind": "stale（沿用本款上次有效值）",
           "stale": true,
-          "error": "Reddit: HTTP 429"
+          "error": "Reddit: HTTP 404"
         },
         "x_twitter": {
           "available": true,
@@ -4746,7 +4772,7 @@
           "origin": "Reddit",
           "kind": "stale（沿用上次有效值）",
           "stale": true,
-          "note": "Reddit: HTTP 429"
+          "note": "Reddit: HTTP 404"
         },
         {
           "key": "x_official",
@@ -4803,7 +4829,7 @@
       "action_engine": "暂不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -4865,14 +4891,14 @@
       ],
       "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 0.0 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 24,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 10,
       "gap_score": 6,
       "launch_days": null,
@@ -4909,7 +4935,7 @@
       "launch_date": null,
       "cn_guide_score": 1,
       "gap_level": "中",
-      "trends_7d": -28.4,
+      "trends_7d": -48.6,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -4918,26 +4944,26 @@
       "note": "候选来源：趣加 FunPlus｜FunPlus《伊莫》全球同步开服，米哈游新作发布预告！｜2026-09-24 08:08｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ada43390b194fd9b11d7ec7d70924d0&url=https%3a%2f%2fm.sohu.com%2fa%2f1080206921_122004016&c=15403086876617453334&mkt=en-us\n需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -28.4,
+          "value": -48.6,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 46.49,
-            "raw": 28.5,
+            "value": 46.82,
+            "raw": 29.8,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 28.5 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 29.8 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -4965,7 +4991,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -28.4,
+          "value": -48.6,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5033,12 +5059,12 @@
         }
       ],
       "total": 43.5,
-      "prev_total": 63.5,
-      "delta": -20.0,
+      "prev_total": 43.5,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -5097,16 +5123,16 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 46.49,
-      "trends_level_raw": 28.5,
-      "trends_level_note": "7d 均值 28.5 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level": 46.82,
+      "trends_level_raw": 29.8,
+      "trends_level_note": "7d 均值 29.8 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 5,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 6,
       "launch_days": null,
@@ -5123,11 +5149,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 46.49,
-        "rise": -28.4,
+        "water": 46.82,
+        "rise": -48.6,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 46.5 · 7d -28.4%"
+        "note": "水位 46.8 · 7d -48.6%"
       }
     },
     {
@@ -5143,7 +5169,7 @@
       "launch_date": "2026-04-29",
       "cn_guide_score": 4,
       "gap_level": "低",
-      "trends_7d": -34.6,
+      "trends_7d": -25.7,
       "reddit_daily": 25,
       "x_mentions": null,
       "total_score": null,
@@ -5152,26 +5178,26 @@
       "note": "2026-04-29 全球同步公测（PC/移动/PS5/Mac/Epic）；海外攻略生态已成熟，Reddit 实测约 24 篇，供给缺口机会已过，主要看版本节点声量",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": -34.6,
+          "value": -25.7,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 2.98,
+            "value": 2.87,
             "raw": 1.8,
             "stale": false,
             "mode": "dual",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 30.7,
+            "anchor_low_raw": 31.8,
             "anchor_high": "video games",
-            "anchor_high_raw": 46.8,
-            "note": "7d 均值 1.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）"
+            "anchor_high_raw": 48.9,
+            "note": "7d 均值 1.8 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）"
           }
         },
         "reddit": {
@@ -5199,7 +5225,7 @@
           "score": 0,
           "weight": 20,
           "weighted": 0.0,
-          "value": -34.6,
+          "value": -25.7,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5259,7 +5285,7 @@
           "score": 0.0,
           "weight": 15,
           "weighted": 0.0,
-          "value": -231,
+          "value": -232,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
@@ -5267,12 +5293,12 @@
         }
       ],
       "total": 45.2,
-      "prev_total": 48.2,
-      "delta": -3.0,
+      "prev_total": 45.2,
+      "delta": 0.0,
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -5331,19 +5357,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 2.98,
+      "trends_level": 2.87,
       "trends_level_raw": 1.8,
-      "trends_level_note": "7d 均值 1.8 · 冷锚「mobile game」30.7 / 热锚「video games」46.8 → 双锚折线定标（冷锚为 50 分界）",
+      "trends_level_note": "7d 均值 1.8 · 冷锚「mobile game」31.8 / 热锚「video games」48.9 → 双锚折线定标（冷锚为 50 分界）",
       "trends_level_stale": false,
       "trends_level_mode": "dual",
       "trends_level_rank": 12,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 30.7,
+      "trends_anchor_low_raw": 31.8,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 46.8,
+      "trends_anchor_high_raw": 48.9,
       "x_state": 12,
       "gap_score": 2,
-      "launch_days": -231,
+      "launch_days": -232,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -5357,11 +5383,11 @@
         "key": "cooling",
         "label": "不投入",
         "rank": 6,
-        "water": 2.98,
-        "rise": -34.6,
+        "water": 2.87,
+        "rise": -25.7,
         "trend": "falling",
         "water_band": "low",
-        "note": "水位 3.0 · 7d -34.6%"
+        "note": "水位 2.9 · 7d -25.7%"
       }
     },
     {
@@ -5377,7 +5403,7 @@
       "launch_date": "2026-12-14",
       "cn_guide_score": 3,
       "gap_level": "高",
-      "trends_7d": 368.0,
+      "trends_7d": 237.2,
       "reddit_daily": 21,
       "x_mentions": null,
       "total_score": null,
@@ -5386,26 +5412,26 @@
       "note": "2026-10-31 官方宣布 2026-12-14 全球公测（PC/PS5/安卓/iOS 同步），全球预约量破 1000 万，入围 gamescom Best Mobile Game；入库日距上线 43 天，正处关键词占位峰值区。海外供给缺口未实测，gap_level 暂按高估，可采样后调整",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": true,
-          "value": 368.0,
+          "value": 237.2,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
           "error": null,
           "tier": "P1",
           "level": {
-            "value": 373.2,
-            "raw": 23.9,
+            "value": 420.38,
+            "raw": 26.0,
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 4.3,
+            "anchor_low_raw": 4.0,
             "anchor_high": "video games",
-            "anchor_high_raw": 6.4,
-            "note": "7d 均值 23.9 · 热锚「video games」6.4 单锚点定标（两锚跨度 2.1 < 15.0）"
+            "anchor_high_raw": 6.2,
+            "note": "7d 均值 26.0 · 热锚「video games」6.2 单锚点定标（两锚跨度 2.2 < 15.0）"
           }
         },
         "reddit": {
@@ -5433,7 +5459,7 @@
           "score": 100,
           "weight": 20,
           "weighted": 20.0,
-          "value": 368.0,
+          "value": 237.2,
           "origin": "Google Trends",
           "kind": "P1 主源",
           "stale": false,
@@ -5490,30 +5516,30 @@
         {
           "key": "launch_window",
           "label": "上线窗口近",
-          "score": 43.8,
+          "score": 43.2,
           "weight": 15,
-          "weighted": 6.57,
-          "value": -2,
+          "weighted": 6.48,
+          "value": -3,
           "origin": "官网/游戏日历",
           "kind": "P3 兜底",
           "stale": false,
           "note": "已上线"
         }
       ],
-      "total": 80.6,
-      "prev_total": 80.8,
-      "delta": -0.2,
+      "total": 80.5,
+      "prev_total": 80.6,
+      "delta": -0.1,
       "action_engine": "抢首发攻略",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
         {
           "key": "trends_dead",
           "label": "Google Trends 失活",
-          "total": 60.6,
+          "total": 60.5,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5523,7 +5549,7 @@
         {
           "key": "reddit_dead",
           "label": "Reddit 失活",
-          "total": 67.1,
+          "total": 67.0,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5533,7 +5559,7 @@
         {
           "key": "x_dead",
           "label": "X/Twitter 失活",
-          "total": 65.6,
+          "total": 65.5,
           "action_engine": "做数据表占位",
           "confidence": "中",
           "stale_sources": [
@@ -5543,7 +5569,7 @@
         {
           "key": "p1_all_dead",
           "label": "P1 全部失败",
-          "total": 32.1,
+          "total": 32.0,
           "action_engine": "人工复核（P1 全部不可用）",
           "confidence": "低",
           "stale_sources": [
@@ -5565,19 +5591,19 @@
       "stale_sources": [
         "reddit"
       ],
-      "trends_level": 373.2,
-      "trends_level_raw": 23.9,
-      "trends_level_note": "7d 均值 23.9 · 热锚「video games」6.4 单锚点定标（两锚跨度 2.1 < 15.0）",
+      "trends_level": 420.38,
+      "trends_level_raw": 26.0,
+      "trends_level_note": "7d 均值 26.0 · 热锚「video games」6.2 单锚点定标（两锚跨度 2.2 < 15.0）",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
       "trends_level_rank": 2,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 4.3,
+      "trends_anchor_low_raw": 4.0,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 6.4,
+      "trends_anchor_high_raw": 6.2,
       "x_state": 12,
       "gap_score": 9,
-      "launch_days": -2,
+      "launch_days": -3,
       "overseas_supply": null,
       "guide_posts": null,
       "guide_hits": null,
@@ -5591,11 +5617,11 @@
         "key": "differentiate",
         "label": "差异化切入",
         "rank": 2,
-        "water": 373.2,
-        "rise": 368.0,
+        "water": 420.38,
+        "rise": 237.2,
         "trend": "rising",
         "water_band": "head",
-        "note": "水位 373.2 · 7d +368.0% · 头部"
+        "note": "水位 420.4 · 7d +237.2% · 头部"
       }
     },
     {
@@ -5620,7 +5646,7 @@
       "note": "候选来源：米哈游｜《崩坏：因缘精灵》上线在即，米哈游能否破局二次元捉宠新赛道？｜2026-11-05 19:02｜http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aed3da055dc421595585ae4f6549419&url=https%3a%2f%2fwww.sohu.com%2fa%2f1097673184_122066679&c=623317353749551992&mkt=en-us\n需人工补：国内攻略成熟度 / 海外供给缺口 / 上线档期",
       "signal_source": "P1: Trends+Reddit+X",
       "confidence": "中",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "signals": {
         "trends": {
           "available": false,
@@ -5635,10 +5661,10 @@
             "stale": false,
             "mode": "single-high",
             "anchor_low": "mobile game",
-            "anchor_low_raw": 4.3,
+            "anchor_low_raw": 4.0,
             "anchor_high": "video games",
-            "anchor_high_raw": 6.4,
-            "note": "7d 均值 0.0 · 热锚「video games」6.4 单锚点定标（两锚跨度 2.1 < 15.0），游戏词低于本批分辨率下限"
+            "anchor_high_raw": 6.2,
+            "note": "7d 均值 0.0 · 热锚「video games」6.2 单锚点定标（两锚跨度 2.2 < 15.0），游戏词低于本批分辨率下限"
           }
         },
         "reddit": {
@@ -5739,7 +5765,7 @@
       "action_engine": "监控不投入",
       "action_basis": "规则引擎",
       "base_score_applied": false,
-      "days_tracked": 30,
+      "days_tracked": 31,
       "ranking_eligible": true,
       "ranking_note": "正式排名",
       "scenarios": [
@@ -5802,14 +5828,14 @@
       ],
       "trends_level": 0.0,
       "trends_level_raw": 0.0,
-      "trends_level_note": "7d 均值 0.0 · 热锚「video games」6.4 单锚点定标（两锚跨度 2.1 < 15.0），游戏词低于本批分辨率下限",
+      "trends_level_note": "7d 均值 0.0 · 热锚「video games」6.2 单锚点定标（两锚跨度 2.2 < 15.0），游戏词低于本批分辨率下限",
       "trends_level_stale": false,
       "trends_level_mode": "single-high",
-      "trends_level_rank": 21,
+      "trends_level_rank": 19,
       "trends_anchor_low": "mobile game",
-      "trends_anchor_low_raw": 4.3,
+      "trends_anchor_low_raw": 4.0,
       "trends_anchor_high": "video games",
-      "trends_anchor_high_raw": 6.4,
+      "trends_anchor_high_raw": 6.2,
       "x_state": 12,
       "gap_score": 6,
       "launch_days": null,
