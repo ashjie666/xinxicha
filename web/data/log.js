@@ -4,13 +4,13 @@ window.XC_LOG = {
     "title": "中国游戏厂商海外信息差监控",
     "subtitle": "20 款国产游戏 × 50 个英文 SEO 关键词 · 每日巡检 · 含 P1→P2→P3 回退逻辑",
     "schema_version": 1,
-    "generated_at_cst": "2026-12-26 15:38:13",
+    "generated_at_cst": "2026-12-27 15:29:58",
     "data_mode": "live",
     "spec_sha": "9cd00c7db5c7eaadc02f7596ffc2cb436a7f30f71b359e7206365c9016898d5d",
     "network": false,
     "probe_detail": "P1 不可达（3s 探测超时被拒），P2 可达（Bing News RSS）",
     "alert": null,
-    "duration_sec": 1711.7,
+    "duration_sec": 1705.8,
     "counts": {
       "days": 30,
       "games_logged": 24
@@ -26,512 +26,6 @@ window.XC_LOG = {
     "days_tracked": 30
   },
   "days": [
-    {
-      "date": "2026-11-24",
-      "runs": [
-        {
-          "at": "2026-11-24 19:18:01",
-          "network": false,
-          "probe_detail": "P1 不可达（3s 探测超时被拒），P2 可达（Bing News RSS）",
-          "data_mode": "live",
-          "duration_sec": 1701.4,
-          "alert": null,
-          "calls": {
-            "trends": {
-              "attempted": 24,
-              "ok": 11,
-              "failed": 13,
-              "skipped": 0
-            },
-            "reddit": {
-              "attempted": 20,
-              "ok": 0,
-              "failed": 20,
-              "skipped": 4
-            },
-            "x_twitter": {
-              "attempted": 24,
-              "ok": 24,
-              "failed": 0,
-              "skipped": 0
-            },
-            "rss": {
-              "attempted": 24,
-              "ok": 24,
-              "failed": 0,
-              "skipped": 0
-            }
-          },
-          "games": [
-            {
-              "id": "monster-hunter-outlanders",
-              "name_cn": "怪物猎人：旅人",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "phantom-blade-zero",
-              "name_cn": "影之刃零",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "roco-kingdom-world",
-              "name_cn": "洛克王国：世界",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "star-valley",
-              "name_cn": "星布谷地",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 10 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "project-origin",
-              "name_cn": "源初之结",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 9 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "project-mugen-neverness",
-              "name_cn": "无限大",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "naruto-mobile-global",
-              "name_cn": "火影忍者手游",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "the-outcast",
-              "name_cn": "异人之下",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "where-winds-meet",
-              "name_cn": "燕云十六声",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "last-asylum-plague",
-              "name_cn": "Last Asylum: Plague",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "clash-of-critters",
-              "name_cn": "Clash of Critters",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "hunger",
-              "name_cn": "HUNGER",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "sword-x-staff",
-              "name_cn": "杖剑传说",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "wenjian-changsheng",
-              "name_cn": "问剑长生",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "tides-of-annihilation",
-              "name_cn": "湮灭之潮",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "arknights-endfield",
-              "name_cn": "明日方舟：终末地",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "azur-promilia",
-              "name_cn": "蓝色星原：旅谣",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "honor-of-kings-world",
-              "name_cn": "王者荣耀世界",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "lost-castle-2",
-              "name_cn": "失落城堡 2",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 404",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "renjian-yixiang",
-              "name_cn": "人间异想计划",
-              "used": [
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Google Search",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 10 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "Reddit: HTTP 429",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "aniimo",
-              "name_cn": "伊莫",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "预算接近用尽（预留给其余源），跳过调用",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "neverness-to-everness",
-              "name_cn": "异环",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 4 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "预算接近用尽（预留给其余源），跳过调用",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "silver-palace",
-              "name_cn": "白银之城",
-              "used": [
-                "P1·Trends",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 11 条"
-              ],
-              "detail": {
-                "trends": "正常",
-                "reddit": "预算接近用尽（预留给其余源），跳过调用",
-                "x_twitter": "正常"
-              }
-            },
-            {
-              "id": "honkai-nexus-anima",
-              "name_cn": "崩坏：因缘精灵",
-              "used": [
-                "Trends（stale）",
-                "Reddit（stale）",
-                "P2·X"
-              ],
-              "fallbacks": [
-                "Fallback: Trends（沿用上次值）",
-                "Fallback: Reddit（沿用上次值）",
-                "Bing News RSS 命中 12 条"
-              ],
-              "detail": {
-                "trends": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
-                "reddit": "预算接近用尽（预留给其余源），跳过调用",
-                "x_twitter": "正常"
-              }
-            }
-          ]
-        }
-      ],
-      "totals": {
-        "monster-hunter-outlanders": 50.2,
-        "phantom-blade-zero": 48.7,
-        "roco-kingdom-world": 58.8,
-        "star-valley": 45.0,
-        "project-origin": 61.8,
-        "project-mugen-neverness": 71.5,
-        "naruto-mobile-global": 65.0,
-        "the-outcast": 55.0,
-        "where-winds-meet": 45.8,
-        "last-asylum-plague": 47.8,
-        "clash-of-critters": 24.8,
-        "hunger": 70.0,
-        "sword-x-staff": 47.2,
-        "wenjian-changsheng": 62.8,
-        "tides-of-annihilation": 47.8,
-        "arknights-endfield": 62.0,
-        "azur-promilia": 69.0,
-        "honor-of-kings-world": 54.5,
-        "lost-castle-2": 59.8,
-        "renjian-yixiang": 47.0,
-        "aniimo": 33.0,
-        "neverness-to-everness": 44.2,
-        "silver-palace": 67.8,
-        "honkai-nexus-anima": 48.5
-      }
-    },
     {
       "date": "2026-11-25",
       "runs": [
@@ -16198,6 +15692,512 @@ window.XC_LOG = {
         "aniimo": 42.0,
         "neverness-to-everness": 65.2,
         "silver-palace": 59.7,
+        "honkai-nexus-anima": 40.5
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "runs": [
+        {
+          "at": "2026-12-27 15:29:58",
+          "network": false,
+          "probe_detail": "P1 不可达（3s 探测超时被拒），P2 可达（Bing News RSS）",
+          "data_mode": "live",
+          "duration_sec": 1705.8,
+          "alert": null,
+          "calls": {
+            "trends": {
+              "attempted": 24,
+              "ok": 11,
+              "failed": 13,
+              "skipped": 0
+            },
+            "reddit": {
+              "attempted": 20,
+              "ok": 0,
+              "failed": 20,
+              "skipped": 4
+            },
+            "x_twitter": {
+              "attempted": 24,
+              "ok": 24,
+              "failed": 0,
+              "skipped": 0
+            },
+            "rss": {
+              "attempted": 24,
+              "ok": 24,
+              "failed": 0,
+              "skipped": 0
+            }
+          },
+          "games": [
+            {
+              "id": "monster-hunter-outlanders",
+              "name_cn": "怪物猎人：旅人",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "phantom-blade-zero",
+              "name_cn": "影之刃零",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 11 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "roco-kingdom-world",
+              "name_cn": "洛克王国：世界",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 10 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "star-valley",
+              "name_cn": "星布谷地",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "project-origin",
+              "name_cn": "源初之结",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "project-mugen-neverness",
+              "name_cn": "无限大",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 11 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "naruto-mobile-global",
+              "name_cn": "火影忍者手游",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 3 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "the-outcast",
+              "name_cn": "异人之下",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 4 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "where-winds-meet",
+              "name_cn": "燕云十六声",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "last-asylum-plague",
+              "name_cn": "Last Asylum: Plague",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 2 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "clash-of-critters",
+              "name_cn": "Clash of Critters",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 11 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "hunger",
+              "name_cn": "HUNGER",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "sword-x-staff",
+              "name_cn": "杖剑传说",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "wenjian-changsheng",
+              "name_cn": "问剑长生",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "tides-of-annihilation",
+              "name_cn": "湮灭之潮",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "arknights-endfield",
+              "name_cn": "明日方舟：终末地",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "azur-promilia",
+              "name_cn": "蓝色星原：旅谣",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 4 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "honor-of-kings-world",
+              "name_cn": "王者荣耀世界",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "lost-castle-2",
+              "name_cn": "失落城堡 2",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 1 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 404",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "renjian-yixiang",
+              "name_cn": "人间异想计划",
+              "used": [
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Google Search",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 10 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "Reddit: HTTP 429",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "aniimo",
+              "name_cn": "伊莫",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 11 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "预算接近用尽（预留给其余源），跳过调用",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "neverness-to-everness",
+              "name_cn": "异环",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 11 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "预算接近用尽（预留给其余源），跳过调用",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "silver-palace",
+              "name_cn": "白银之城",
+              "used": [
+                "P1·Trends",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "正常",
+                "reddit": "预算接近用尽（预留给其余源），跳过调用",
+                "x_twitter": "正常"
+              }
+            },
+            {
+              "id": "honkai-nexus-anima",
+              "name_cn": "崩坏：因缘精灵",
+              "used": [
+                "Trends（stale）",
+                "Reddit（stale）",
+                "P2·X"
+              ],
+              "fallbacks": [
+                "Fallback: Trends（沿用上次值）",
+                "Fallback: Reddit（沿用上次值）",
+                "Bing News RSS 命中 12 条"
+              ],
+              "detail": {
+                "trends": "Trends 数据不足（7 日峰值 0 低于可信下限 5（批内归一化截断，变化率不可信））",
+                "reddit": "预算接近用尽（预留给其余源），跳过调用",
+                "x_twitter": "正常"
+              }
+            }
+          ]
+        }
+      ],
+      "totals": {
+        "monster-hunter-outlanders": 73.3,
+        "phantom-blade-zero": 65.3,
+        "roco-kingdom-world": 57.8,
+        "star-valley": 57.0,
+        "project-origin": 65.0,
+        "project-mugen-neverness": 64.6,
+        "naruto-mobile-global": 64.5,
+        "the-outcast": 57.0,
+        "where-winds-meet": 73.2,
+        "last-asylum-plague": 45.8,
+        "clash-of-critters": 35.2,
+        "hunger": 52.5,
+        "sword-x-staff": 57.2,
+        "wenjian-changsheng": 60.8,
+        "tides-of-annihilation": 47.2,
+        "arknights-endfield": 49.0,
+        "azur-promilia": 51.0,
+        "honor-of-kings-world": 64.5,
+        "lost-castle-2": 53.2,
+        "renjian-yixiang": 39.0,
+        "aniimo": 45.0,
+        "neverness-to-everness": 49.8,
+        "silver-palace": 59.6,
         "honkai-nexus-anima": 40.5
       }
     }
